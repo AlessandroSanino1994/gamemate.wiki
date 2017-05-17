@@ -16,3 +16,5 @@ Example of response:
 SessionToken : SHA512 Session Token connected to the session
 ```
 If some error occurred an ErrorMessage response is sent.
+
+NOTE: Register and login take exactly same params in this implementation.
