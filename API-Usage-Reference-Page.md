@@ -1,14 +1,5 @@
 The API has multiple references regarding main features and Entity-specific features.
 
-:
-1. [[Listing Owner's games]]
-2. [[Adding/Removing a Game]]
-
-User Features:
-1. [[Listing Enabled Games]]
-2. [[Enabling/Disabling a Game]]
-3. [[Join a match]] _*PRE-ALPHA FEATURE, DO NOT USE IN PRODUCTION ENVIRONMENT!*_
-
 # Common features
 ## Accessing the API
 API Access is obtained through HTTP Requests, main Methods are GET and POST.
@@ -107,9 +98,28 @@ Required params:
 
 #User features
 You can obtain a list of games by sending a request to
-`{{yourserver.online}}/owner/game/list`
+`{{yourserver.online}}/user/game/list/all`
+
 Required params:
 ```
-  OwnerID int
+  UserID int
   SessionToken String
+```
+You can obtain a list of enabled games by sending a request to
+`{{yourserver.online}}/user/game/list/enabled`
+
+Required params:
+```
+  UserID int
+  SessionToken String
+```
+
+You can enable or disable games by sending a request to
+`{{yourserver.online}}/game/action`
+
+Required params:
+```
+  UserID int
+  SessionToken String
+  Enabled boolean
 ```
