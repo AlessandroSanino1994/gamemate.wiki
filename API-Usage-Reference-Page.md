@@ -96,7 +96,7 @@ Required params:
   SessionToken String
 ```
 
-#User features
+# User features
 You can obtain a list of games by sending a request to
 `{{yourserver.online}}/user/game/list/all`
 
