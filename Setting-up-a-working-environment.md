@@ -26,6 +26,7 @@ You need to import the mysqldump you will find in the repository into your Maria
 This is a bit long procedure so prepare yourself:
 1. Get the dependencies needed by the logical layer (echo, jwt, crypto, acme, and so on).
 2. Move the repository into a folder inside $GOPATH.
-3. Build the repository source code by running `go build main.go`.
-4. Move the executable to your logical server/s.
-
+3. Change config variables inside configuration folder files to point to your layers in the architecture (setup before).
+4. Build the repository source code by running `go build main.go >> logfile`.
+5. Move the executable to your logical server/s.
+6. Later you will read the logs into the logfile which is created. (if you did not redirect output it will be shown on CLI.
