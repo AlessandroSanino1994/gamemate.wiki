@@ -2,8 +2,8 @@ The API has multiple references regarding main features and Entity-specific feat
 
 Main features:
 
-1. [[Accessing the API]]
-2. [[Registration and Deletion]]
+1. [[Accessing the API|Accessing-the-API]]
+2. [[Registration and Deletion of an Entity|Registration-and-Deletion]]
 
 Developer features:
 1. [[Adding/Removing a Token]]
